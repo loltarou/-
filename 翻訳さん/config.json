@@ -1,0 +1,10 @@
+{
+  "_comment": "ここを直接編集して拡張機能をリロードすれば反映されます",
+  "geminiApiKey": "APIを入力",
+  "geminiModel": "gemini-flash-lite-latest",
+  "_geminiModelComment": "モデルIDはGoogle AI Studioで最新のFlash-Liteの正式なIDを確認して置き換えてください（命名が変わることがあります）",
+  "targetLanguage": "ja",
+  "lookaheadSeconds": 60,
+  "rebufferThresholdSeconds": 20,
+  "manualGameTitle": ""
+}

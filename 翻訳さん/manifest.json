@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube AI字幕翻訳",
+  "version": "0.1.0",
+  "description": "YouTubeの自動生成字幕をAIで自然な日本語に翻訳して表示します（個人配布用）",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/watch*"],
+      "js": ["content_script.js"],
+      "css": ["content_style.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "assets/icon.png",
+    "48": "assets/icon.png",
+    "128": "assets/icon.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["assets/icon.svg", "config.json", "glossaries/*.json", "interceptor.js"],
+      "matches": ["https://www.youtube.com/*"]
+    }
+  ]
+}

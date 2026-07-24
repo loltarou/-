@@ -1,0 +1,138 @@
+/* ID指定でYouTube純正の .ytp-button より優先度を上げ、中央寄せを確実に効かせる */
+#yt-ai-caption-btn.yt-ai-caption-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 48px;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+  vertical-align: top;
+  opacity: 1;
+}
+
+#yt-ai-caption-btn .yt-ai-caption-btn img,
+#yt-ai-caption-btn img {
+  width: 28px;
+  height: 28px;
+  margin: 0 auto;
+  display: block;
+  /* OFF: グレースケールで灰色っぽく、少し暗く */
+  filter: grayscale(1) brightness(0.9) opacity(0.55);
+  transition: filter 0.15s ease;
+}
+
+#yt-ai-caption-btn:hover img {
+  filter: grayscale(1) brightness(1.1) opacity(0.8);
+}
+
+/* ON: 自作アイコンの元の色のまま + ふんわり水色の光 */
+#yt-ai-caption-btn.yt-ai-caption-btn--active img {
+  filter: drop-shadow(0 0 4px rgba(0, 160, 233, 0.85));
+}
+
+#yt-ai-caption-btn.yt-ai-caption-btn--active:hover img {
+  filter: brightness(1.1) drop-shadow(0 0 5px rgba(0, 160, 233, 0.95));
+}
+
+/* ===== 設定パネル ===== */
+.yt-ai-caption-settings {
+  position: absolute;
+  right: 12px;
+  bottom: 60px;
+  z-index: 2147483647;
+  width: 280px;
+  padding: 14px 16px;
+  box-sizing: border-box;
+  background: rgba(28, 28, 30, 0.97);
+  color: #f1f1f1;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5);
+  font-family: "YouTube Noto", Roboto, "Noto Sans JP", sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+  cursor: default;
+  user-select: none;
+}
+
+.yt-ai-caption-settings .yac-title {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #00a0e9;
+}
+
+.yt-ai-caption-settings .yac-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 11px;
+}
+
+.yt-ai-caption-settings .yac-row > span {
+  color: #cfcfcf;
+  font-size: 12px;
+}
+
+.yt-ai-caption-settings .yac-check {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+.yt-ai-caption-settings .yac-check > span {
+  color: #f1f1f1;
+  font-size: 13px;
+}
+
+.yt-ai-caption-settings .yac-check input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #00a0e9;
+  cursor: pointer;
+  margin: 0;
+}
+
+.yt-ai-caption-settings .yac-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 8px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 6px;
+  color: #fff;
+  font-size: 13px;
+  outline: none;
+}
+
+.yt-ai-caption-settings .yac-input:focus {
+  border-color: #00a0e9;
+}
+
+.yt-ai-caption-settings .yac-num {
+  width: 90px;
+}
+
+/* selectは開いたときのオプション一覧が白背景になりがちなので、
+   背景・文字色を明示して見えるようにする */
+.yt-ai-caption-settings select.yac-input {
+  cursor: pointer;
+  background-color: #1c1c1e;
+  color: #ffffff;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.yt-ai-caption-settings select.yac-input option {
+  background-color: #1c1c1e;
+  color: #ffffff;
+}
+
+.yt-ai-caption-settings .yac-note {
+  margin-top: 4px;
+  font-size: 11px;
+  color: #9aa0a6;
+}

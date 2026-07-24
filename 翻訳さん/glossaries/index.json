@@ -1,0 +1,19 @@
+{
+  "_comment": "ゲームタイトル文字列(部分一致)→用語集ファイルの対応表。値が文字列なら言語共通の1ファイル。値がオブジェクトなら字幕の言語コード(en/ko/zh等)ごとにファイルを切り替え、無い言語はdefaultを使う。",
+  "League of Legends": {
+    "en": "LoL_EN.json",
+    "ko": "LoL_KR.json",
+    "zh": "LoL_CN.json",
+    "default": "LoL_EN.json"
+  },
+  "VALORANT": "valo.json",
+  "Valorant": "valo.json",
+  "Apex Legends": "apex.json",
+  "Overwatch": "overwatch.json",
+  "Minecraft": "minecraft.json",
+  "Genshin Impact": "genshin.json",
+  "原神": "genshin.json",
+  "Fortnite": "fortnite.json",
+  "サンプルゲーム": "example.json",
+  "Sample Game": "example.json"
+}
