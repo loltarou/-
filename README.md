@@ -72,10 +72,7 @@ Webストア非公開・個人利用/個人配布前提の構成です。
 
 ゲームの判定は「設定パネルの手動選択 → 動画のゲームチップ自動検出」の順。字幕の言語は字幕データから自動判定されます。
 
-## アイコンの差し替え
 
-- プレイヤー内ボタン：`assets/icon.svg` を差し替え（ON/OFFの色付けはCSS側で自動）
-- 拡張機能一覧用：`assets/icon.png`（128x128のPNG）を差し替え
 
 ## 仕組み・技術メモ
 
@@ -98,8 +95,6 @@ content_script.js     ボタン/設定パネル注入・字幕書き換え
 interceptor.js        YouTubeの字幕取得を横取り(ページ本体に注入)
 content_style.css     ボタン・設定パネルの見た目
 config.json           初期設定(APIキー等。設定パネルが優先)
-assets/icon.svg       プレイヤー内ボタンのアイコン
-assets/icon.png       拡張機能一覧用アイコン(128x128 PNG)
 glossaries/index.json ゲームタイトル→用語集ファイルの対応表
 glossaries/*.json     各ゲームの用語集
 ```
